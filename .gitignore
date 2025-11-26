@@ -1,0 +1,7 @@
+files
+start.exe
+node_modules
+dist
+src-tauri/target
+bun.lock
+.DS_Store

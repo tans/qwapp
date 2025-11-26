@@ -1,0 +1,42 @@
+:root {
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+body {
+  margin: 0;
+}
+
+#app {
+  padding: 32px;
+}
+
+.process-list {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.process-row {
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 6px;
+}
+
+.error-box {
+  margin-top: 16px;
+  min-height: 40px;
+  font-size: 0.9rem;
+  background: rgba(239, 68, 68, 0.08);
+  border-radius: 6px;
+  padding: 12px;
+  white-space: pre-wrap;
+}
+
+.hook-label {
+  margin-top: 12px;
+  font-size: 1rem;
+  color: #38bdf8;
+}
